@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 1rem; }
+pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; }
+code { font-family: monospace; }
+img { max-width: 100%; }
+header h1 a { text-decoration: none; color: #333; }

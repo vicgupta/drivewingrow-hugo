@@ -1,0 +1,71 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Drive Win Grow"
+theme = "blowfish"
+
+summaryLength = 200
+
+[params]
+  description = "Drive Win Grow"
+  colorScheme = "blowfish"
+  hotlinkFeatureImage = true
+
+[params.homepage]
+  layout = "card"
+  showRecent = true
+  showRecentItems = 12
+  cardView = true
+  cardViewScreenWidth = false
+  showMoreLink = true
+  showMoreLinkDest = "/posts/"
+
+[params.list]
+  cardView = true
+  cardViewScreenWidth = false
+
+[params.article]
+  showHero = true
+  heroStyle = "basic"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[pagination]
+  pagerSize = 20
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "Python"
+  url = "/categories/python/"
+  weight = 2
+
+[[menu.main]]
+  name = "Generative AI"
+  url = "/categories/generative-ai/"
+  weight = 3
+
+[[menu.main]]
+  name = "Knowledge Graphs"
+  url = "/categories/knowledge-graphs/"
+  weight = 4
+
+[[menu.main]]
+  name = "Data Science"
+  url = "/categories/data-science-with-python/"
+  weight = 5
+
+[[menu.main]]
+  name = "Microsoft"
+  url = "/categories/microsoft/"
+  weight = 6

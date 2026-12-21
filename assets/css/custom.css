@@ -1,0 +1,18 @@
+/* Widen article content and prevent code truncation */
+.article-content,
+.prose,
+.max-w-prose {
+  max-width: 100% !important;
+}
+
+/* Make code blocks wrap instead of being clipped */
+pre, pre code {
+  white-space: pre-wrap !important;
+  word-break: break-word !important;
+  overflow-x: visible !important;
+}
+
+/* Ensure containers don't clip horizontally */
+section, article, .min-w-0 {
+  overflow: visible !important;
+}

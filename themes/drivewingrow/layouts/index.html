@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ .Site.Title }}</h1>
+<p>Latest posts:</p>
+<ul>
+{{ range first 50 .Site.RegularPages }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{ end }}
+</ul>
+{{ end }}
+

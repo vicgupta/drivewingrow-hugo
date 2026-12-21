@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  <p><time>{{ .Date.Format "January 2, 2006" }}</time> &mdash; {{ .Params.author }}</p>
+  {{ if .Params.featured_image }}<img src="{{ .Params.featured_image }}" alt="{{ .Title }}">{{ end }}
+  <div class="content">
+    {{ .Content }}
+  </div>
+  {{ if .Params.categories }}
+  <p>Categories: {{ range .Params.categories }}<a href="/categories/{{ . }}/">{{ . }}</a> {{ end }}</p>
+  {{ end }}
+</article>
+{{ end }}
+
